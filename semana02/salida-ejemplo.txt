@@ -1,0 +1,94 @@
+=== /etc ===
+/etc guarda archivos de configuracion del sistema en texto plano.
+total 1144
+drwxr-xr-x  5 root                 root                  4096 Aug 26 05:30 ModemManager
+drwxr-xr-x  8 root                 root                  4096 Nov 30 00:15 NetworkManager
+drwxr-xr-x  2 root                 root                  4096 Aug 26 05:33 PackageKit
+drwxr-xr-x  3 root                 root                  4096 Aug 26 05:31 UPower
+drwxr-xr-x 11 root                 root                  4096 Aug 26 05:33 X11
+-rw-r--r--  1 root                 root                  4027 Nov  4  2025 adduser.conf
+drwxr-xr-x  3 root                 root                  4096 Aug 26 05:29 alsa
+drwxr-xr-x  2 root                 root                  4096 Nov 30 00:10 alternatives
+-rw-r--r--  1 root                 root                   394 Oct 31  2025 anacrontab
+drwxr-xr-x  5 root                 root                  4096 Aug 26 05:29 apm
+drwxr-xr-x  2 root                 root                  4096 Aug 26 05:29 apparmor
+drwxr-xr-x  9 root                 root                  4096 Sep 22 09:43 apparmor.d
+drwxr-xr-x  3 root                 root                  4096 Aug 26 05:31 apport
+drwxr-xr-x  9 root                 root                  4096 Sep 22 09:27 apt
+drwxr-xr-x  3 root                 root                  4096 Aug 26 05:31 avahi
+-rw-r--r--  1 root                 root                  2553 Feb 13  2026 bash.bashrc
+-rw-r--r--  1 root                 root                    45 Sep 28  2025 bash_completion
+drwxr-xr-x  2 root                 root                  4096 Nov 30 00:05 bash_completion.d
+-rw-r--r--  1 root                 root                   367 Mar 10  2026 bindresvport.blacklist
+----------------------------------
+
+=== /var ===
+/var guarda datos que cambian: registros, colas y caches.
+total 48K
+drwxr-xr-x  2 root root     4.0K Nov 30 00:21 backups
+drwxr-xr-x 21 root root     4.0K Sep 22 10:47 cache
+drwxrwsrwt  2 root whoopsie 4.0K Nov 30 03:48 crash
+drwxr-xr-x 72 root root     4.0K Nov 30 00:05 lib
+drwxr-xr-x  2 root root     4.0K Apr 20  2026 local
+lrwxrwxrwx  1 root root        9 Aug 26 05:27 lock -> /run/lock
+drwxrwxr-x 17 root syslog   4.0K Nov 30 03:49 log
+drwxrwsr-x  2 root mail     4.0K Aug 26 05:27 mail
+drwxrwsrwt  2 root whoopsie 4.0K Aug 26 05:31 metrics
+drwxr-xr-x  2 root root     4.0K Aug 26 05:27 opt
+lrwxrwxrwx  1 root root        4 Aug 26 05:27 run -> /run
+drwxr-xr-x 15 root root     4.0K Aug 26 05:35 snap
+drwxr-xr-x  6 root root     4.0K Aug 26 05:29 spool
+drwxrwxrwt 11 root root     4.0K Nov 30 03:57 tmp
+----------------------------------
+
+=== /home ===
+/home contiene un subdirectorio por usuario con sus archivos personales.
+total 4
+drwxr-x--- 17 vboxuser vboxuser 4096 Nov 30 00:16 vboxuser
+----------------------------------
+
+=== /bin ===
+/bin contiene programas esenciales disponibles para todo usuario.
+lrwxrwxrwx 1 root root 7 Apr 20  2026 /bin -> usr/bin
+----------------------------------
+
+=== /tmp ===
+/tmp contiene archivos temporales que se vacian al reiniciar.
+total 0
+drwx------ 5 root root 100 Nov 30 03:52 snap-private-tmp
+drwx------ 3 root root  60 Nov 30 03:49 systemd-private-f58e7c42687e4c3a80ebb9869f118945-ModemManager.service-QDSkn2
+drwx------ 3 root root  60 Nov 30 03:48 systemd-private-f58e7c42687e4c3a80ebb9869f118945-chrony.service-YgcBBk
+drwx------ 3 root root  60 Nov 30 03:49 systemd-private-f58e7c42687e4c3a80ebb9869f118945-colord.service-yyTRDG
+drwx------ 3 root root  60 Nov 30 03:50 systemd-private-f58e7c42687e4c3a80ebb9869f118945-fwupd.service-8XBZLu
+drwx------ 3 root root  60 Nov 30 03:48 systemd-private-f58e7c42687e4c3a80ebb9869f118945-polkit.service-JumBku
+drwx------ 3 root root  60 Nov 30 03:49 systemd-private-f58e7c42687e4c3a80ebb9869f118945-power-profiles-daemon.service-x5alhL
+drwx------ 3 root root  60 Nov 30 03:48 systemd-private-f58e7c42687e4c3a80ebb9869f118945-switcheroo-control.service-6ekSwL
+drwx------ 3 root root  60 Nov 30 03:48 systemd-private-f58e7c42687e4c3a80ebb9869f118945-systemd-logind.service-AnpJrE
+drwx------ 3 root root  60 Nov 30 03:49 systemd-private-f58e7c42687e4c3a80ebb9869f118945-upower.service-n9ST0S
+----------------------------------
+
+=== /proc ===
+/proc es un sistema virtual: el kernel genera su contenido al leerlo.
+total 0
+dr-xr-xr-x  9 root            root                          0 Nov 30 03:48 1
+dr-xr-xr-x  9 _chrony         _chrony                       0 Nov 30 03:49 1029
+dr-xr-xr-x  9 root            root                          0 Nov 30 03:49 1031
+dr-xr-xr-x  9 root            netdev                        0 Nov 30 03:49 1037
+dr-xr-xr-x  9 _chrony         _chrony                       0 Nov 30 03:49 1047
+dr-xr-xr-x  9 root            root                          0 Nov 30 03:49 1101
+dr-xr-xr-x  9 root            root                          0 Nov 30 03:49 1197
+dr-xr-xr-x  9 root            root                          0 Nov 30 03:48 12
+dr-xr-xr-x  9 root            root                          0 Nov 30 03:49 1213
+dr-xr-xr-x  9 lp              lp                            0 Nov 30 03:49 1238
+dr-xr-xr-x  9 cups-browsed    lpadmin                       0 Nov 30 03:49 1257
+dr-xr-xr-x  9 root            root                          0 Nov 30 03:49 1284
+dr-xr-xr-x  9 root            root                          0 Nov 30 03:48 13
+dr-xr-xr-x  9 root            root                          0 Nov 30 03:50 1365
+dr-xr-xr-x  9 root            root                          0 Nov 30 03:48 14
+dr-xr-xr-x  9 root            root                          0 Nov 30 03:49 1407
+dr-xr-xr-x  9 root            root                          0 Nov 30 03:48 15
+dr-xr-xr-x  9 rtkit           rtkit                         0 Nov 30 03:49 1509
+dr-xr-xr-x  9 root            root                          0 Nov 30 03:48 155
+----------------------------------
+
+Exploracion completada.
