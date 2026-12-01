@@ -1,41 +1,41 @@
 === Monitor de procesos ===
 Usuario: vboxuser
-Fecha: Tue Dec  1 04:30:17 AM UTC 2026
+Fecha: Tue Dec  1 04:34:14 AM UTC 2026
 
 === Procesos del usuario ordenados por %CPU ===
     PID STAT %CPU %MEM COMMAND
-  18924 R+   50.0  0.1 ps
-   4287 Sl    7.5 17.9 Isolated Web Co
-   2617 Rsl   6.0  9.5 gnome-shell
-   3465 Rl    5.8 15.2 firefox
-   4881 Sl    0.5  7.2 ptyxis
+  19118 R+    100  0.1 ps
+   4287 Sl    7.5 18.2 Isolated Web Co
+   2617 Ssl   6.0  9.5 gnome-shell
+   3465 Sl    5.8 15.4 firefox
+   4881 Rl    0.5  7.2 ptyxis
    4268 Sl    0.4  2.1 Isolated Servic
    3897 Sl    0.3  0.3 snap
-   4755 Sl    0.2 10.7 Isolated Web Co
-   3846 Sl    0.2  3.4 Privileged Cont
+   4755 Sl    0.2 10.3 Isolated Web Co
+   3846 Sl    0.2  3.6 Privileged Cont
    4223 Sl    0.1  1.8 Isolated Web Co
    2752 Ssl   0.0  0.2 ibus-daemon
    2334 Ss    0.0  0.1 dbus-daemon
    2948 Sl    0.0  0.5 ibus-extension-
-  16586 Sl    0.0  0.9 gjs
-  10775 Sl    0.0  2.9 gnome-clocks
    3166 Sl    0.0  0.1 ibus-engine-sim
+  10775 Sl    0.0  2.9 gnome-clocks
+  16586 Sl    0.0  0.9 gjs
    2300 Ss    0.0  0.1 systemd
    4062 Sl    0.0  1.4 WebExtensions
    4909 Ssl   0.0  0.1 ptyxis-agent
 
 === Proceso de mayor consumo ===
-  18926 ps              50.0
+  19120 ps               100
 
 === Conteo por estado ===
       1 R
      96 S
 
 === Proceso de prueba ===
-Proceso de prueba lanzado con PID=18937
+Proceso de prueba lanzado con PID=19131
     PID STAT CMD
-  18937 S+   sleep 60
-[1]+ 18937 Running                    sleep 60 &
+  19131 S+   sleep 60
+[1]+ 19131 Running                    sleep 60 &
 
 === Terminacion en dos etapas ===
 Termino correctamente con SIGTERM
