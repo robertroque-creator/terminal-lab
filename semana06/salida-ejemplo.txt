@@ -1,0 +1,24 @@
+=== Sistema ===
+Linux LINUX 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+NAME="Ubuntu"
+VERSION_ID="26.04"
+VERSION="26.04.1 LTS (Resolute Raccoon)"
+VERSION_CODENAME=resolute
+up 4 hours, 58 minutes
+               total        used        free      shared  buff/cache   available
+Mem:           3.4Gi       2.8Gi       108Mi       108Mi       682Mi       631Mi
+=== Usuario ===
+vboxuser
+uid=1000(vboxuser) gid=1000(vboxuser) groups=1000(vboxuser),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),100(users),111(lpadmin),114(lxd)
+vboxuser adm cdrom sudo dip plugdev users lpadmin lxd
+=== Disco ===
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           702M  2.7M  699M   1% /run
+/dev/sda2        25G  7.6G   16G  33% /
+tmpfs           1.8G     0  1.8G   0% /dev/shm
+tmpfs           1.8G   24K  1.8G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           351M   92K  351M   1% /run/user/1000
+12K	.
