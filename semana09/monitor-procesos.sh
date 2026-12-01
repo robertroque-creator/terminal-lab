@@ -51,3 +51,5 @@ fi
 
 echo ""
 echo "Monitoreo completado."
+
+# La limpieza automatica se configura al iniciar el proceso de prueba.
