@@ -1,13 +1,13 @@
 === Monitor de procesos ===
 Usuario: vboxuser
-Fecha: Tue Dec  1 04:30:16 AM UTC 2026
+Fecha: Tue Dec  1 04:30:17 AM UTC 2026
 
 === Procesos del usuario ordenados por %CPU ===
     PID STAT %CPU %MEM COMMAND
-  18888 R+   66.6  0.1 ps
+  18924 R+   50.0  0.1 ps
    4287 Sl    7.5 17.9 Isolated Web Co
-   2617 Ssl   6.0  9.5 gnome-shell
-   3465 Sl    5.8 15.2 firefox
+   2617 Rsl   6.0  9.5 gnome-shell
+   3465 Rl    5.8 15.2 firefox
    4881 Sl    0.5  7.2 ptyxis
    4268 Sl    0.4  2.1 Isolated Servic
    3897 Sl    0.3  0.3 snap
@@ -25,17 +25,17 @@ Fecha: Tue Dec  1 04:30:16 AM UTC 2026
    4909 Ssl   0.0  0.1 ptyxis-agent
 
 === Proceso de mayor consumo ===
-  18890 ps               100
+  18926 ps              50.0
 
 === Conteo por estado ===
-      3 R
-     94 S
+      1 R
+     96 S
 
 === Proceso de prueba ===
-Proceso de prueba lanzado con PID=18901
+Proceso de prueba lanzado con PID=18937
     PID STAT CMD
-  18901 S+   sleep 60
-[1]+ 18901 Running                    sleep 60 &
+  18937 S+   sleep 60
+[1]+ 18937 Running                    sleep 60 &
 
 === Terminacion en dos etapas ===
 Termino correctamente con SIGTERM
