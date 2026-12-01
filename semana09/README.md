@@ -37,3 +37,13 @@ Para guardar el reporte:
 
 Extension opcional: estudiar la captura de interrupciones mediante
 trap para limpiar procesos si el script se interrumpe.
+
+## Verificacion
+
+Se ejecuto el monitor y se guardo su salida en reporte-ejemplo.txt.
+
+Comprobaciones realizadas:
+- Codigo de salida esperado: 0.
+- Secciones del reporte: 6.
+- Terminacion ordenada mediante SIGTERM.
+- Archivos de la semana generados correctamente.
