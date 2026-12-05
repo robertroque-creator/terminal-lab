@@ -47,7 +47,7 @@ Write-Output "Exploracion completada."
 Write-Output " === Descubrimiento === "
 
 Write-Output "Cmdlets con el sustantivo Item:"
-Get-Command -Noun Item -CommandType Cmdlet |
+Get-Command -Noun Item | Where-Object { $_.CommandType -eq "Cmdlet" } |
     Select-Object Name, Source | Format-Table -AutoSize | Out-String | Write-Output
 
 Write-Output "Sintesis de la ayuda de Get-ChildItem:"

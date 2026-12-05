@@ -98,9 +98,9 @@ Name  Length LastWriteTime
 11099        12/5/2026 3:05:33 AM
 1137         12/5/2026 2:51:29 AM
 11644        12/5/2026 2:51:29 AM
-11722        12/5/2026 2:51:29 AM
-11879        12/5/2026 2:51:29 AM
 11906        12/5/2026 3:05:33 AM
+1196         12/5/2026 2:51:29 AM
+11961        12/5/2026 2:51:29 AM
 
 
 --------------------------------------------------
@@ -108,12 +108,20 @@ Name  Length LastWriteTime
 Exploracion completada.
  === Descubrimiento === 
 Cmdlets con el sustantivo Item:
-[31;1mGet-Command: [0m/home/vboxuser/terminal-lab/semana10/explorar-sistema.ps1:50[0m
-[31;1m[0m[36;1mLine |[0m
-[31;1m[0m[36;1m[36;1m  50 | [0m [36;1mGet-Command -Noun Item -CommandType Cmdlet[0m |[0m
-[31;1m[0m[36;1m[36;1m[0m[36;1m[0m[36;1m     | [31;1m ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
-[31;1m[0m[36;1m[36;1m[0m[36;1m[0m[36;1m[31;1m[31;1m[36;1m     | [31;1mParameter set cannot be resolved using the specified named parameters. One or more parameters issued cannot be used together or an[0m
-[31;1m[0m[36;1m[36;1m[0m[36;1m[0m[36;1m[31;1m[31;1m[36;1m[31;1m[36;1m     | [31;1minsufficient number of parameters were provided.[0m
+
+Name        Source
+----        ------
+Clear-Item  Microsoft.PowerShell.Management
+Copy-Item   Microsoft.PowerShell.Management
+Get-Item    Microsoft.PowerShell.Management
+Invoke-Item Microsoft.PowerShell.Management
+Move-Item   Microsoft.PowerShell.Management
+New-Item    Microsoft.PowerShell.Management
+Remove-Item Microsoft.PowerShell.Management
+Rename-Item Microsoft.PowerShell.Management
+Set-Item    Microsoft.PowerShell.Management
+
+
 Sintesis de la ayuda de Get-ChildItem:
 
 Name     : Get-ChildItem
