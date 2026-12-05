@@ -1,0 +1,130 @@
+Exploracion del sistema - PowerShell
+
+ === /etc === 
+/etc guarda la configuracion del sistema en texto plano.
+
+Name              Length LastWriteTime
+----              ------ -------------
+alsa                     8/26/2026 5:29:44 AM
+alternatives             11/30/2026 12:10:27 AM
+apm                      8/26/2026 5:29:19 AM
+apparmor                 8/26/2026 5:29:00 AM
+apparmor.d               9/22/2026 9:43:58 AM
+apport                   8/26/2026 5:31:42 AM
+apt                      9/22/2026 9:27:52 AM
+avahi                    8/26/2026 5:31:16 AM
+bash_completion.d        11/30/2026 12:05:03 AM
+binfmt.d                 4/15/2026 6:32:53 PM
+
+
+--------------------------------------------------
+
+ === /var === 
+/var guarda datos que cambian: registros, colas y caches.
+
+Name    Length LastWriteTime
+----    ------ -------------
+backups        12/5/2026 2:05:47 AM
+cache          9/22/2026 10:47:22 AM
+crash          12/4/2026 9:39:45 PM
+lib            11/30/2026 12:05:02 AM
+local          4/20/2026 8:46:31 AM
+lock           8/26/2026 5:27:19 AM
+log            12/4/2026 9:34:50 PM
+mail           8/26/2026 5:27:19 AM
+metrics        8/26/2026 5:31:11 AM
+opt            8/26/2026 5:27:19 AM
+
+
+--------------------------------------------------
+
+ === /home === 
+/home contiene un subdirectorio por usuario.
+
+Name     Length LastWriteTime
+----     ------ -------------
+vboxuser        12/5/2026 3:04:46 AM
+
+
+--------------------------------------------------
+
+ === /bin === 
+/bin contiene los programas esenciales del sistema.
+
+Name               Length LastWriteTime
+----               ------ -------------
+X11                       2/27/2026 6:18:59 PM
+[                  28     3/30/2026 4:50:24 PM
+3cpio              709512 2/5/2026 9:55:13 AM
+aa-enabled         14720  7/13/2026 5:43:46 PM
+aa-exec            14720  7/13/2026 5:43:46 PM
+aa-features-abi    14720  7/13/2026 5:43:46 PM
+aconnect           22992  2/18/2026 5:40:51 AM
+acpidbg            1622   11/6/2026 1:23:31 AM
+add-apt-repository 25004  9/22/2026 8:06:01 AM
+addr2line          26     11/24/2026 11:00:22 PM
+
+
+--------------------------------------------------
+
+ === /tmp === 
+/tmp contiene archivos temporales que se borran al reiniciar.
+
+Name                                                                                  Length LastWriteTime
+----                                                                                  ------ -------------
+snap-private-tmp                                                                             12/5/2026 2:05:47 AM
+systemd-private-23e42892d7dc4747997aee286be27845-chrony.service-XIsfKX                       12/4/2026 9:34:43 PM
+systemd-private-23e42892d7dc4747997aee286be27845-colord.service-PQ4ya1                       12/4/2026 9:34:58 PM
+systemd-private-23e42892d7dc4747997aee286be27845-fwupd.service-MMsBuP                        12/4/2026 9:47:17 PM
+systemd-private-23e42892d7dc4747997aee286be27845-ModemManager.service-QUeKJm                 12/4/2026 9:34:46 PM
+systemd-private-23e42892d7dc4747997aee286be27845-polkit.service-RIyN7M                       12/4/2026 9:34:44 PM
+systemd-private-23e42892d7dc4747997aee286be27845-power-profiles-daemon.service-ZXQMDt        12/4/2026 9:34:50 PM
+systemd-private-23e42892d7dc4747997aee286be27845-switcheroo-control.service-5UWWbO           12/4/2026 9:34:44 PM
+systemd-private-23e42892d7dc4747997aee286be27845-systemd-logind.service-VFzWKr               12/4/2026 9:34:44 PM
+systemd-private-23e42892d7dc4747997aee286be27845-upower.service-YCPUD1                       12/4/2026 9:35:00 PM
+
+
+--------------------------------------------------
+
+ === /proc === 
+/proc es virtual: el kernel genera su contenido al leerlo.
+
+Name  Length LastWriteTime
+----  ------ -------------
+1            12/4/2026 9:34:32 PM
+1035         12/5/2026 2:51:29 AM
+10988        12/5/2026 3:05:33 AM
+11098        12/5/2026 3:05:33 AM
+11099        12/5/2026 3:05:33 AM
+1137         12/5/2026 2:51:29 AM
+11644        12/5/2026 2:51:29 AM
+11722        12/5/2026 2:51:29 AM
+11879        12/5/2026 2:51:29 AM
+11906        12/5/2026 3:05:33 AM
+
+
+--------------------------------------------------
+
+Exploracion completada.
+ === Descubrimiento === 
+Cmdlets con el sustantivo Item:
+[31;1mGet-Command: [0m/home/vboxuser/terminal-lab/semana10/explorar-sistema.ps1:50[0m
+[31;1m[0m[36;1mLine |[0m
+[31;1m[0m[36;1m[36;1m  50 | [0m [36;1mGet-Command -Noun Item -CommandType Cmdlet[0m |[0m
+[31;1m[0m[36;1m[36;1m[0m[36;1m[0m[36;1m     | [31;1m ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[31;1m[0m[36;1m[36;1m[0m[36;1m[0m[36;1m[31;1m[31;1m[36;1m     | [31;1mParameter set cannot be resolved using the specified named parameters. One or more parameters issued cannot be used together or an[0m
+[31;1m[0m[36;1m[36;1m[0m[36;1m[0m[36;1m[31;1m[31;1m[36;1m[31;1m[36;1m     | [31;1minsufficient number of parameters were provided.[0m
+Sintesis de la ayuda de Get-ChildItem:
+
+Name     : Get-ChildItem
+Synopsis : 
+           Get-ChildItem [[-Path] <string[]>] [[-Filter] <string>] [-Include <string[]>] [-Exclude <string[]>] [-Recurse] [-Depth <uint>] [-Force] [-Name] [-Attributes <FlagsExpression[FileAttributes]>] [-FollowSymlink] [-Directory] [-File] [-Hidden] [-ReadOnly] [-System] [<CommonParameters>]
+           
+           Get-ChildItem [[-Filter] <string>] -LiteralPath <string[]> [-Include <string[]>] [-Exclude <string[]>] [-Recurse] [-Depth <uint>] [-Force] [-Name] [-Attributes <FlagsExpression[FileAttributes]>] [-FollowSymlink] [-Directory] [-File] [-Hidden] [-ReadOnly] [-System] [<CommonParameters>]
+           
+
+
+Cantidad de elementos en /etc:
+235
+
+Exploracion completada.
